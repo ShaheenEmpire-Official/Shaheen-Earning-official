@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071426">
+  <title>SHAHEEN EARNING — Earn with verified opportunities</title>
+  <style>
+    :root{--bg:#071426;--panel:#101f34;--panel2:#142943;--line:#263b55;--text:#f4f7fb;--muted:#9eb0c6;--blue:#398cf5;--cyan:#61c8ee;--green:#31c48d;--yellow:#f3c96b;--red:#ff7777;--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 90% 0%,#12385a 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}.wrap{width:min(1100px,100% - 28px);margin:auto}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:19px 0;gap:12px}.brand{font-size:21px;font-weight:900;letter-spacing:.7px}.brand b{color:#60aaff}.status{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:7px}.dot{width:8px;height:8px;background:var(--green);border-radius:50%}
+    .auth-shell{min-height:calc(100dvh - 85px);display:grid;place-items:center;padding:20px 0 50px}.auth-card{width:min(470px,100%);background:linear-gradient(155deg,#142943,#0d1a2d);border:1px solid var(--line);border-radius:26px;padding:25px;box-shadow:0 24px 70px #0005}.eyebrow{color:#75b8ff;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.auth-card h1{font-size:29px;line-height:1.16;margin:9px 0}.sub{color:var(--muted);margin:0 0 22px}.tabs{display:grid;grid-template-columns:1fr 1fr;background:#09182a;padding:5px;border-radius:13px;margin:20px 0}.tabs button{border:0;background:transparent;color:var(--muted);padding:11px;border-radius:10px;font-weight:800}.tabs button.active{background:#1e3856;color:white}.field{display:grid;gap:7px;margin:13px 0}.field label{font-size:13px;color:#c5d2e2;font-weight:700}.field input,.field select{width:100%;background:#09182a;border:1px solid #304761;color:white;border-radius:12px;padding:13px 14px;outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #398cf522}.btn{border:0;border-radius:13px;padding:13px 16px;font-weight:850;transition:.18s}.btn:disabled{opacity:.55;cursor:not-allowed}.primary{background:linear-gradient(110deg,#2879e7,#42a7f8);color:white}.secondary{background:#1a304a;color:white;border:1px solid #35516e}.google{background:#fff;color:#253247;width:100%;display:flex;align-items:center;justify-content:center;gap:10px}.full{width:100%}.or{display:flex;align-items:center;gap:12px;color:#8295ab;font-size:12px;margin:17px 0}.or:before,.or:after{content:"";height:1px;background:#30445c;flex:1}.fine{font-size:12px;color:#91a4ba;margin-top:16px}.msg{padding:11px 13px;border-radius:12px;margin:12px 0;font-size:13px;display:none}.msg.show{display:block}.msg.error{background:#3b2028;color:#ffc0c0;border:1px solid #71404a}.msg.info{background:#1b3048;color:#c6e3ff;border:1px solid #365879}.msg.good{background:#14372f;color:#a9f3d5;border:1px solid #286a58}
+    .app{padding-bottom:92px}.hero{background:linear-gradient(115deg,#14365a,#10233a 65%);border:1px solid #2c4c6c;border-radius:24px;padding:22px;margin:8px 0 18px}.hero-row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.hero h1{font-size:26px;margin:3px 0 5px}.hero p{color:#b6c9dc;margin:0}.balance-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.metric{background:#0b1b2eaa;border:1px solid #34516f;border-radius:16px;padding:14px}.metric span{font-size:12px;color:#afc1d5}.metric strong{display:block;font-size:25px;margin-top:3px}.section{margin:22px 0}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.section h2{font-size:19px;margin:0}.muted{color:var(--muted)}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.category{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:15px;text-align:left;color:white;min-height:100px}.category .ico{font-size:22px}.category b{display:block;margin-top:7px}.category small{color:var(--muted)}.category.active{border-color:#4c9cf4;background:#142e4b}.offer-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.offer{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:15px}.offer h3{font-size:16px;margin:0 0 6px}.offer p{font-size:13px;color:var(--muted);margin:0 0 12px}.offer-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}.reward{color:#8ed7ff;font-weight:900}.empty{border:1px dashed #405671;border-radius:16px;padding:23px;text-align:center;color:var(--muted);grid-column:1/-1}.ad-slot{border:1px dashed #405671;background:#0b1a2b;border-radius:15px;min-height:82px;display:grid;place-items:center;text-align:center;padding:12px;color:#8ea2b9;font-size:12px}.ad-slot b{display:block;color:#c5d5e7;font-size:13px}.list{display:grid;gap:9px}.list-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.pill{font-size:11px;border-radius:99px;padding:4px 8px;background:#243a52;color:#c9d9eb}.bottom{position:fixed;bottom:0;left:0;right:0;background:#081629ee;backdrop-filter:blur(14px);border-top:1px solid #243a52;padding:9px max(12px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;z-index:10}.nav{background:transparent;border:0;color:#8ea3ba;display:grid;gap:2px;justify-items:center;font-size:10px;padding:5px 8px}.nav span{font-size:19px}.nav.active{color:#74b8ff}.page{display:none}.page.active{display:block}.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.note{background:#302b1d;border-left:4px solid var(--yellow);color:#f3e0a9;padding:13px;border-radius:12px;font-size:13px}.small-btn{padding:8px 11px;font-size:12px}.logout{white-space:nowrap}.footer{text-align:center;color:#72869e;font-size:12px;padding:25px 0}
+    @media(max-width:600px){.wrap{width:calc(100% - 24px)}.top{padding:15px 0}.brand{font-size:18px}.auth-card{padding:20px}.balance-grid{gap:7px}.metric{padding:11px}.metric strong{font-size:21px}.metric span{font-size:11px}.category-grid{grid-template-columns:repeat(2,1fr)}.offer-list{grid-template-columns:1fr}.hero{padding:17px}.hero h1{font-size:23px}.profile-grid{grid-template-columns:1fr}.bottom{justify-content:space-between}.nav{padding:5px 4px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">SHAHEEN <b>EARNING</b></div>
+      <div class="status" id="topStatus"><span class="dot"></span> Secure earning hub</div>
+    </header>
+
+    <main id="authView" class="auth-shell">
+      <section class="auth-card">
+        <div class="eyebrow">Welcome to Shaheen</div>
+        <h1 id="authTitle">Create your account</h1>
+        <p class="sub" id="authSub">Sign up to explore verified earning opportunities.</p>
+        <div class="tabs">
+          <button id="signupTab" class="active" type="button">Create account</button>
+          <button id="loginTab" type="button">Log in</button>
+        </div>
+        <div id="authMsg" class="msg"></div>
+        <form id="emailForm">
+          <div class="field" id="nameField"><label for="displayName">Your name</label><input id="displayName" autocomplete="name" maxlength="60" placeholder="Enter your name"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="password">Password</label><input id="password" type="password" minlength="6" autocomplete="current-password" required placeholder="At least 6 characters"></div>
+          <button class="btn primary full" id="emailSubmit" type="submit">Create account</button>
+        </form>
+        <div class="or">OR CONTINUE WITH</div>
+        <button class="btn google" id="googleBtn" type="button"><strong style="font-size:18px;color:#4285f4">G</strong> Continue with Google</button>
+        <p class="fine">No joining fee. Never pay anyone to unlock an offer. Rewards are credited only after partner verification.</p>
+      </section>
+    </main>
+
+    <main id="appView" class="app hidden">
+      <section class="hero">
+        <div class="hero-row">
+          <div><div class="eyebrow">Member dashboard</div><h1>Welcome, <span id="memberName">Member</span></h1><p>Your verified activity, wallet and opportunities.</p></div>
+          <button class="btn secondary small-btn logout" id="logoutBtn">Log out</button>
+        </div>
+        <div class="balance-grid">
+          <div class="metric"><span>Available points</span><strong id="availablePoints">—</strong></div>
+          <div class="metric"><span>Reserved points</span><strong id="reservedPoints">—</strong></div>
+          <div class="metric"><span>Lifetime earned</span><strong id="lifetimePoints">—</strong></div>
+        </div>
+      </section>
+
+      <section id="dashboardPage" class="page active">
+        <div class="section">
+          <div class="section-head"><h2>Explore opportunities</h2><span class="pill">Partner offers</span></div>
+          <div class="category-grid" id="categoryGrid">
+            <button class="category active" data-category="all"><span class="ico">✨</span><b>All offers</b><small>Every available category</small></button>
+            <button class="category" data-category="game"><span class="ico">🎮</span><b>Games</b><small>Game partner offers</small></button>
+            <button class="category" data-category="survey"><span class="ico">📝</span><b>Surveys</b><small>Eligible surveys</small></button>
+            <button class="category" data-category="task"><span class="ico">☑️</span><b>Tasks</b><small>Simple partner tasks</small></button>
+            <button class="category" data-category="app"><span class="ico">📲</span><b>Apps</b><small>App-related offers</small></button>
+            <button class="category" data-category="other"><span class="ico">🎁</span><b>Other</b><small>More opportunities</small></button>
+          </div>
+        </div>
+        <div class="section">
+          <div class="section-head"><h2>Available offers</h2><button class="btn secondary small-btn" id="refreshOffers">Refresh</button></div>
+          <div id="offersMessage" class="msg info show">Loading partner offers…</div>
+          <div id="offerList" class="offer-list"></div>
+        </div>
+        <div class="section">
+          <div class="section-head"><h2>Sponsored</h2><span class="pill">Advertisement</span></div>
+          <div class="ad-slot" id="adSlot"><div><b>Ad placement not configured</b>Approved ad-network code must be added here before ads can run.</div></div>
+        </div>
+      </section>
+
+      <section id="offersPage" class="page">
+        <div class="section-head"><h2>Partner offers</h2><button class="btn secondary small-btn" id="refreshOffers2">Refresh</button></div>
+        <div class="note">Only offers returned by the connected partner are shown. Availability depends on your country, profile and partner inventory.</div>
+        <div id="offersMessage2" class="msg info show">Loading partner offers…</div>
+        <div id="offerList2" class="offer-list"></div>
+      </section>
+
+      <section id="transactionsPage" class="page">
+        <div class="section-head"><h2>Transactions</h2><button class="btn secondary small-btn" id="refreshTransactions">Refresh</button></div>
+        <div id="transactions" class="list"><div class="empty">Loading transaction history…</div></div>
+      </section>
+
+      <section id="withdrawPage" class="page">
+        <div class="section-head"><h2>Request withdrawal</h2></div>
+        <div class="note">A request is not an instant payment. Admin review and payment-provider processing are required. Never submit someone else's payment account.</div>
+        <form id="withdrawForm" class="auth-card" style="width:100%;margin-top:14px">
+          <div class="field"><label for="withdrawMethod">Payment method</label><select id="withdrawMethod" required><option value="">Choose method</option><option value="Easypaisa">Easypaisa</option><option value="JazzCash">JazzCash</option></select></div>
+          <div class="field"><label for="paymentAccount">Your account number</label><input id="paymentAccount" required inputmode="numeric" maxlength="30" placeholder="Enter your own payment account"></div>
+          <div class="field"><label for="withdrawPoints">Points to withdraw</label><input id="withdrawPoints" type="number" min="1" step="1" required placeholder="Enter points"></div>
+          <button class="btn primary full" type="submit">Submit withdrawal request</button>
+          <div id="withdrawMsg" class="msg"></div>
+        </form>
+        <div class="section"><h2>My withdrawal requests</h2><div id="withdrawals" class="list"><div class="empty">Loading requests…</div></div></div>
+      </section>
+
+      <section id="profilePage" class="page">
+        <div class="section-head"><h2>Your profile</h2></div>
+        <form id="profileForm" class="auth-card" style="width:100%">
+          <div class="field"><label for="profileName">Display name</label><input id="profileName" maxlength="60"></div>
+          <div class="field"><label for="profileCountry">Country</label><select id="profileCountry"><option>Pakistan</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Other</option></select></div>
+          <button class="btn primary full" type="submit">Save profile</button><div id="profileMsg" class="msg"></div>
+        </form>
+      </section>
+      <div class="footer">SHAHEEN EARNING · Verified partner rewards · No joining fees</div>
+    </main>
+  </div>
+
+  <nav id="bottomNav" class="bottom hidden">
+    <button class="nav active" data-page="dashboard"><span>⌂</span>Home</button>
+    <button class="nav" data-page="offers"><span>✧</span>Offers</button>
+    <button class="nav" data-page="transactions"><span>↔</span>Activity</button>
+    <button class="nav" data-page="withdraw"><span>▣</span>Withdraw</button>
+    <button class="nav" data-page="profile"><span>●</span>Profile</button>
+  </nav>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, GoogleAuthProvider, signInWithPopup, updateProfile, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+    // Public Firebase web config. Keep private service-account keys out of this file.
+    const firebaseConfig = {
+      apiKey: "AIzaSyAOiPqwI9eBkDj-tTIbnwRG7l_46K-6WmU",
+      authDomain: "shaheen-earning-7e611.firebaseapp.com",
+      databaseURL: "https://shaheen-earning-7e611-default-rtdb.firebaseio.com",
+      projectId: "shaheen-earning-7e611",
+      storageBucket: "shaheen-earning-7e611.firebasestorage.app",
+      messagingSenderId: "906723970059",
+      appId: "1:906723970059:web:bc9af2d1443787691f0b0e",
+      measurementId: "G-J4B0ZM41JT"
+    };
+
+    // This must be the deployed Cloudflare Worker for the matching backend.
+    const API_BASE = "https://shaheen-earning-official.mushtaqasghar669.workers.dev";
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const googleProvider = new GoogleAuthProvider();
+    googleProvider.setCustomParameters({ prompt: "select_account" });
+
+    const $ = id => document.getElementById(id);
+    let currentUser = null, activeCategory = "all", cachedOffers = [];
+    const errorText = e => {
+      const map = {
+        "auth/email-already-in-use":"This email already has an account. Log in instead.",
+        "auth/invalid-email":"Please enter a valid email address.",
+        "auth/weak-password":"Use a password with at least 6 characters.",
+        "auth/invalid-credential":"Email or password is incorrect.",
+        "auth/popup-closed-by-user":"Google sign-in was closed before finishing.",
+        "auth/unauthorized-domain":"This website domain is not authorized in Firebase Authentication.",
+        "auth/popup-blocked":"Your browser blocked the Google sign-in popup. Allow popups and try again."
+      };
+      return map[e?.code] || e?.message || "Something went wrong. Please try again.";
+    };
+    function showMsg(id, text, type="info"){const el=$(id);if(!el)return;el.textContent=text;el.className=`msg show ${type}`;}
+    function hideMsg(id){const el=$(id);if(el)el.className="msg";}
+    function setAuthMode(mode){
+      const signup=mode==="signup";
+      $("signupTab").classList.toggle("active",signup);$("loginTab").classList.toggle("active",!signup);
+      $("nameField").classList.toggle("hidden",!signup);
+      $("authTitle").textContent=signup?"Create your account":"Welcome back";
+      $("authSub").textContent=signup?"Sign up to explore verified earning opportunities.":"Log in to access your dashboard and partner offers.";
+      $("emailSubmit").textContent=signup?"Create account":"Log in";
+      $("password").autocomplete=signup?"new-password":"current-password";
+      hideMsg("authMsg");
+    }
+    $("signupTab").onclick=()=>setAuthMode("signup");
+    $("loginTab").onclick=()=>setAuthMode("login");
+    $("emailForm").addEventListener("submit",async e=>{
+      e.preventDefault();const mode=$("signupTab").classList.contains("active")?"signup":"login";
+      const email=$("email").value.trim(),password=$("password").value;
+      $("emailSubmit").disabled=true;$("emailSubmit").textContent="Please wait…";
+      try{
+        if(mode==="signup"){
+          const cred=await createUserWithEmailAndPassword(auth,email,password);
+          const name=$("displayName").value.trim();
+          if(name) await updateProfile(cred.user,{displayName:name});
+        }else await signInWithEmailAndPassword(auth,email,password);
+      }catch(err){showMsg("authMsg",errorText(err),"error");}
+      finally{$("emailSubmit").disabled=false;$("emailSubmit").textContent=mode==="signup"?"Create account":"Log in";}
+    });
+    $("googleBtn").onclick=async()=>{
+      $("googleBtn").disabled=true;
+      try{await signInWithPopup(auth,googleProvider);}catch(err){showMsg("authMsg",errorText(err),"error");}
+      finally{$("googleBtn").disabled=false;}
+    };
+    $("logoutBtn").onclick=()=>signOut(auth);
+
+    async function api(path, options={}){
+      if(!currentUser)throw new Error("Please log in again.");
+      const token=await currentUser.getIdToken();
+      const response=await fetch(API_BASE+path,{...options,headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json",...(options.headers||{})}});
+      const raw=await response.text();let data={};try{data=raw?JSON.parse(raw):{};}catch{data={message:raw};}
+      if(!response.ok)throw new Error(data.error||data.message||`Server error (${response.status})`);
+      return data;
+    }
+    function number(v){return Number(v||0).toLocaleString();}
+    function safeText(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+    function renderOffers(targetId){
+      const root=$(targetId);root.innerHTML="";
+      const list=cachedOffers.filter(o=>activeCategory==="all"||String(o.category||o.type||"other").toLowerCase().includes(activeCategory));
+      if(!list.length){root.innerHTML='<div class="empty">No partner offers are available for this category right now. Try Refresh later. Do not pay to unlock offers.</div>';return;}
+      for(const o of list){
+        const card=document.createElement("article");card.className="offer";
+        const title=safeText(o.title||o.name||"Partner opportunity");
+        const desc=safeText(o.description||o.instructions||"Check the partner requirements before starting.");
+        const reward=safeText(o.reward_name||o.reward||o.points||"Partner reward");
+        card.innerHTML=`<h3>${title}</h3><p>${desc}</p><div class="offer-foot"><span class="reward">${reward}</span><span class="pill">${safeText(o.category||o.type||"Offer")}</span></div>`;
+        if(o.url||o.click_url){const a=document.createElement("a");a.href=o.url||o.click_url;a.target="_blank";a.rel="noopener noreferrer";a.className="btn primary full";a.style.display="block";a.style.textAlign="center";a.style.textDecoration="none";a.style.marginTop="12px";a.textContent="View partner offer";card.appendChild(a);}
+        root.appendChild(card);
+      }
+    }
+    async function loadOffers(){
+      showMsg("offersMessage","Connecting to the verified offers partner…","info");showMsg("offersMessage2","Connecting to the verified offers partner…","info");
+      $("offerList").innerHTML="";$("offerList2").innerHTML="";
+      try{
+        // Expected backend contract: GET /api/offerwall/url returns {url:"https://..."}.
+        const data=await api("/api/offerwall/url");
+        if(data.offers&&Array.isArray(data.offers)){cachedOffers=data.offers;hideMsg("offersMessage");hideMsg("offersMessage2");}
+        else if(data.url){
+          cachedOffers=[];
+          $("offerList").innerHTML=`<div class="empty">Partner offerwall is ready. Open the secure partner offer page to see live offers.</div>`;
+          $("offerList2").innerHTML=`<div class="empty">Partner offerwall is ready. Open the secure partner offer page to see live offers.</div>`;
+          for(const id of ["offerList","offerList2"]){
+            const frame=document.createElement("iframe");frame.src=data.url;frame.title="Verified partner offers";frame.loading="lazy";frame.referrerPolicy="strict-origin-when-cross-origin";frame.style.cssText="width:100%;min-height:680px;border:0;border-radius:16px;background:white;grid-column:1/-1";
+            $(id).appendChild(frame);
+          }
+          hideMsg("offersMessage");hideMsg("offersMessage2");return;
+        }else throw new Error("The offers server did not return an offer list or secure offerwall URL.");
+        renderOffers("offerList");renderOffers("offerList2");
+      }catch(err){
+        cachedOffers=[];showMsg("offersMessage","Offers could not load: "+err.message,"error");showMsg("offersMessage2","Offers could not load: "+err.message,"error");
+        $("offerList").innerHTML='<div class="empty">No verified offers are being shown because the partner connection has not returned valid data.</div>';
+        $("offerList2").innerHTML='<div class="empty">No verified offers are being shown because the partner connection has not returned valid data.</div>';
+      }
+    }
+    async function loadDashboard(){
+      try{
+        // Expected backend contract: GET /api/me returns {profile,balance:{available,reserved,lifetime}}.
+        const d=await api("/api/me");
+        const b=d.balance||d.wallet||{};
+        $("availablePoints").textContent=number(b.available??b.availablePoints);
+        $("reservedPoints").textContent=number(b.reserved??b.reservedPoints);
+        $("lifetimePoints").textContent=number(b.lifetime??b.lifetimeEarned);
+        if(d.profile){$("profileName").value=d.profile.displayName||currentUser.displayName||"";$("profileCountry").value=d.profile.country||"Pakistan";}
+      }catch(err){
+        $("availablePoints").textContent="—";$("reservedPoints").textContent="—";$("lifetimePoints").textContent="—";
+        showMsg("offersMessage","Dashboard data unavailable: "+err.message,"error");
+      }
+    }
+    async function loadTransactions(){
+      $("transactions").innerHTML='<div class="empty">Loading transaction history…</div>';
+      try{
+        const d=await api("/api/transactions");const rows=d.transactions||d.items||[];
+        if(!rows.length){$("transactions").innerHTML='<div class="empty">No verified transactions yet.</div>';return;}
+        $("transactions").innerHTML=rows.map(x=>`<div class="list-row"><div><b>${safeText(x.description||x.offer_name||"Reward transaction")}</b><div class="muted" style="font-size:12px">${safeText(x.created_at||x.date||"")}</div></div><div style="text-align:right"><b>${safeText(x.points??x.reward??"—")}</b><div class="pill">${safeText(x.status||"Recorded")}</div></div></div>`).join("");
+      }catch(err){$("transactions").innerHTML=`<div class="empty">Could not load transactions: ${safeText(err.message)}</div>`;}
+    }
+    async function loadWithdrawals(){
+      $("withdrawals").innerHTML='<div class="empty">Loading withdrawal requests…</div>';
+      try{const d=await api("/api/withdrawals");const rows=d.withdrawals||d.items||[];
+        $("withdrawals").innerHTML=rows.length?rows.map(x=>`<div class="list-row"><div><b>${safeText(x.method||"Withdrawal")}</b><div class="muted" style="font-size:12px">${safeText(x.created_at||x.date||"")}</div></div><div style="text-align:right"><b>${number(x.points)}</b><div class="pill">${safeText(x.status||"Pending")}</div></div></div>`).join(""):'<div class="empty">No withdrawal requests yet.</div>';
+      }catch(err){$("withdrawals").innerHTML=`<div class="empty">Could not load requests: ${safeText(err.message)}</div>`;}
+    }
+    $("withdrawForm").addEventListener("submit",async e=>{
+      e.preventDefault();const btn=e.submitter;btn.disabled=true;
+      try{
+        const body={method:$("withdrawMethod").value,account:$("paymentAccount").value.trim(),points:Number($("withdrawPoints").value)};
+        if(!Number.isSafeInteger(body.points)||body.points<1)throw new Error("Enter a whole number of points.");
+        const d=await api("/api/withdrawals",{method:"POST",body:JSON.stringify(body)});
+        showMsg("withdrawMsg",d.message||"Withdrawal request submitted for admin review.","good");e.target.reset();await loadDashboard();await loadWithdrawals();
+      }catch(err){showMsg("withdrawMsg",err.message,"error");}finally{btn.disabled=false;}
+    });
+    $("profileForm").addEventListener("submit",async e=>{
+      e.preventDefault();const btn=e.submitter;btn.disabled=true;
+      try{await api("/api/profile",{method:"POST",body:JSON.stringify({displayName:$("profileName").value.trim(),country:$("profileCountry").value})});showMsg("profileMsg","Profile saved.","good");}
+      catch(err){showMsg("profileMsg",err.message,"error");}finally{btn.disabled=false;}
+    });
+    function showPage(name){
+      document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+      const page=$(name+"Page");if(page)page.classList.add("active");
+      document.querySelectorAll(".nav").forEach(n=>n.classList.toggle("active",n.dataset.page===name));
+      if(name==="offers")loadOffers();if(name==="transactions")loadTransactions();if(name==="withdraw")loadWithdrawals();
+      window.scrollTo({top:0,behavior:"smooth"});
+    }
+    document.querySelectorAll(".nav").forEach(n=>n.onclick=()=>showPage(n.dataset.page));
+    $("refreshOffers").onclick=loadOffers;$("refreshOffers2").onclick=loadOffers;$("refreshTransactions").onclick=loadTransactions;
+    $("categoryGrid").addEventListener("click",e=>{
+      const btn=e.target.closest("[data-category]");if(!btn)return;
+      activeCategory=btn.dataset.category;document.querySelectorAll(".category").forEach(x=>x.classList.toggle("active",x===btn));
+      renderOffers("offerList");renderOffers("offerList2");
+    });
+    onAuthStateChanged(auth,async user=>{
+      currentUser=user;
+      $("authView").classList.toggle("hidden",!!user);$("appView").classList.toggle("hidden",!user);$("bottomNav").classList.toggle("hidden",!user);
+      $("topStatus").innerHTML=user?'<span class="dot"></span> Signed in securely':'<span class="dot"></span> Secure earning hub';
+      if(user){
+        $("memberName").textContent=user.displayName||user.email?.split("@")[0]||"Member";
+        $("profileName").value=user.displayName||"";
+        await loadDashboard();await loadOffers();
+      }
+    });
+  </script>
+</body>
+</html>
